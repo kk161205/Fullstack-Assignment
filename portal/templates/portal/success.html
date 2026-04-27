@@ -1,0 +1,13 @@
+{% extends 'portal/base.html' %}
+
+{% block title %}Success{% endblock %}
+
+{% block content %}
+<div style="text-align: center; padding: 50px;">
+    <div style="font-size: 50px; color: #2ecc71; margin-bottom: 20px;">✔</div>
+    <h2 style="color: #2ecc71; margin-bottom: 15px;">Form Saved Successfully!</h2>
+    <p style="color: #666; margin-bottom: 40px;">Your examination details have been recorded in our system. You can now return to the dashboard.</p>
+    
+    <a href="{% url 'dashboard' %}" class="btn btn-blue">Back to Dashboard</a>
+</div>
+{% endblock %}
